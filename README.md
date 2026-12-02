@@ -51,8 +51,19 @@ Recent open leads may understate conversion rates.
 Sales pace is an average since launch; early months may be faster.
 Only 10 projects, so segment comparisons show a signal, not proof.
 
-Screenshots
-Few screenshots of result grids have uploaded
+## Screenshots
+
+### Q1: Which area is selling most?
+![Q1 result](Q1_Result.png)
+
+### Q2: Which area costs highest?
+![Q2 result](Q2_Result.png)
+
+### Q5: Units sold in each project
+![Q5 result](Q5_Result.png)
+
+### Q8: Which project is selling fastest?
+![Q8 result](Q8_Result.png)
 
 Author
 Lavanya | Chennai
