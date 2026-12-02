@@ -52,7 +52,7 @@ Sales pace is an average since launch; early months may be faster.
 Only 10 projects, so segment comparisons show a signal, not proof.
 
 Screenshots
-Few result grids of screenshots have uploaded
+Few screenshots of result grids have uploaded
 
 Author
 Lavanya | Chennai
